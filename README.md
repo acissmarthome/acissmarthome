@@ -170,7 +170,7 @@ Hơn 14 năm tiên phong công nghệ nhà thông minh không dây tại Việt 
 <table>
   <tr>
     <td>📍 <b>Head office</b></td>
-    <td>No. 36, Street 15, Quarter 5, Hiep Binh Chanh Ward, Thu Duc City, Ho Chi Minh City, Vietnam</td>
+    <td>No. 36, Street 15, Quarter 5, Hiep Binh Ward, Ho Chi Minh City, Vietnam</td>
   </tr>
   <tr>
     <td>✉️ <b>Email</b></td>
